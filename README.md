@@ -22,7 +22,8 @@
 ## 📦 Install
 
 ```bash
-pip install tiny-inspector
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-inspector.git
 ```
 
 Or just copy `tiny_inspector.py` into your project — it has **zero dependencies**.
